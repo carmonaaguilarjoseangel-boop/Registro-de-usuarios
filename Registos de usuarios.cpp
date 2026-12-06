@@ -22,7 +22,7 @@ void crearCuenta(std::vector<Cuenta> &registro) {
 		}
 
 		if(c.nombre.size() > 10) {
-			std::cout << "Error: nombre muy largi\n";
+			std::cout << "Error: nombre muy largo\n";
 			continue;
 		}
 		break;
